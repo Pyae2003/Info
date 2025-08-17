@@ -1,1 +1,4 @@
-# Info
+- 👋 Hi, I’m Pyae Khant.
+- 👀 I’m interested in Computer Science, Backend enginnering,cloud computing, Security Stuff etc...
+- 🌱 I’m currently learning Programming at UCSM(University of Computer Studies, Mandalay)(COE).
+- 📫 How to reach me .
